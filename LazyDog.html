@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>LazyDog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="banner">
+        <h1>Lazy Dog</h1>
+        <h3 style="font-size: 25px;">Clínica Veterinaria</h3>
+    </div>
+
+
+<h2  class="title"> Bienvenido a Lazy Dog</h2>
+    <p style="text-align: center;">
+        <em>¡Cuidamos a tu mejor amigo!</em>
+    </p>
+
+    
+    <div style="text-align: center;">
+    <img src="http://nacekomie.ru/forum/files/560_852d1c1bd5d6b5757a060546a9bc1d62.gif"
+         alt="Perro feliz"
+         width="100"
+         height="100">
+    </div>
+    
+    <p>   
+    En Lazy Dog creemos que los perros no solo son mascotas, sino miembros esenciales de la familia. 
+    Por eso, nuestra clínica está diseñada para ser un espacio tranquilo, seguro y lleno de cariño, 
+    donde cada peludo se sienta cómodo desde el primer momento.
+    </p>
+
+    <p>
+    Nuestro equipo de veterinarios y cuidadores trabaja con paciencia y dedicación,
+    priorizando siempre el bienestar físico y emocional de cada perro. Nos tomamos el
+    tiempo necesario para conocer a cada paciente, escuchar a sus familias y ofrecer
+    una atención personalizada, porque entendemos que cada peludo es único y merece
+    cuidados especiales en cada etapa de su vida.
+    </p>
+
+    <h2 class="title">Nuestra filosofía</h2>
+    <p>
+    En Lazy Dog nos guiamos por una atención empática, paciente y respetuosa. Sabemos que las visitas al veterinario pueden ser estresantes, así que cuidamos cada detalle para que la experiencia sea lo más relajada posible: voces suaves, tiempos de espera reducidos y un trato lleno de afecto.
+    </p>
+    
+<h2 class="title">Nuestros Servicios</h2>
+    <ul>
+        <li><strong>Consultas Veterinarias. </strong> Evaluaciones de salud, diagnósticos y tratamientos personalizados.</li>
+        <li><strong>Vacunación. </strong> Protege a tu perro contra enfermedades comunes con nuestro programa de vacunación completo.</li>
+        <li><strong>Cirugías. </strong> Procedimientos quirúrgicos realizados por veterinarios altamente capacitados.</li>
+        <li><strong>Baño y Peluquería.</strong> Mantén a tu perro limpio y bien arreglado con nuestros servicios de baño y peluquería.</li>
+        <li><strong>Adopción Responsable.</strong> Promovemos la adopción de perros rescatados, brindándoles un hogar amoroso.</li>
+    </ul>
+
+<div id="formulario-cita" class="formulario">
+    <h2>Agendar Cita</h2>
+
+    <fieldset>
+        <legend style = "color:rgb(167, 112, 95)">Datos del propietario</legend>
+
+        <label>Nombre completo:</label>
+        <input type="text" required>
+
+        <label>Número de teléfono:</label>
+        <input type="tel" required>
+
+        <label>Correo electrónico:</label>
+        <input type="email" required>
+    </fieldset>
+
+    <fieldset>
+        <legend style = "color:rgb(167, 112, 95)">Datos del perro</legend>
+
+        <label>Nombre del perro:</label>
+        <input type="text" required>
+
+        <label>Raza:</label>
+        <input type="text" required>
+
+        <label>Edad:</label>
+        <input type="number" min="0" required>
+    </fieldset>
+
+    <fieldset>
+        <legend style = "color:rgb(167, 112, 95)">Datos de la cita</legend>
+
+        <label >Tipo de consulta:</label>
+        <select required>
+            <option value="">Seleccione una opción</option>
+            <option>Consulta</option>
+            <option>Vacunación</option>
+            <option>Cirugía</option>
+            <option>Baño y peluquería</option>
+        </select>
+
+        <label>Fecha:</label>
+        <input type="date" required>
+
+        <label>Hora:</label>
+        <input type="time" required>
+    </fieldset>
+
+    <button type="button"
+        onclick="alert('La cita se ha realizado exitosamente. ¡Gracias por confiar en Lazy Dog!')">
+    Confirmar Cita
+</button>
+
+</div>
+
+
+
+</body>
+</html>

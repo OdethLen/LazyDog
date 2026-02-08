@@ -1,0 +1,76 @@
+body {
+    background-color:rgb(243, 222, 203);
+}
+
+.banner {
+    width: 100%;
+    height: 300px;
+
+    background-image: url("img/Puppy.jpg"); 
+    background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+
+    font-family: serif;
+}
+
+.banner h1 {
+    font-size: 80px;
+    margin: 0;
+}
+
+.banner p {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.banner .btn {
+    padding: 12px 25px;
+    background-color: #74ccff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 30px;
+    margin: 20px 0;
+    text-align: center;
+    font-family: serif;
+    color: #795450;
+    background-color: #b68a86;
+    border:6px solid #997370;
+}
+
+.title {
+    background-color: #b69886;
+    padding: 10px 50px;
+}
+
+p, li{
+    text-align: justify;
+    font-family: Georgia,cursive;
+    font-size: 18px;
+}
+
+
+button {
+    background-color: #b68a86;     
+    color: #ffffff;                 
+    font-family: Georgia, serif;    
+    font-size: 18px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
